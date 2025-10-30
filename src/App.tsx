@@ -145,10 +145,11 @@ export default function App() {
                 Hi, I'm
               </div>
               <div className="text-7xl md:text-8xl font-heading  mb-6 text-black dark:text-white leading-tight">
-                Adhil Mohmd <span className="text-5xl italic">VK.</span>
+                Adhil Mohmd <span className="text-5xl">VK.</span>
               </div>
               <p className="text-xl italic md:text-2xl font-sans mb-12 text-black dark:text-white font-light tracking-tight">
-                Full-Stack Developer
+                <span className="text-sm not-italic">Wanna be</span> Full-Stack
+                Developer
               </p>
             </div>
 
@@ -307,7 +308,7 @@ export default function App() {
         className="py-32 bg-[#f5f5f5] dark:bg-black border-y border-black dark:border-white"
       >
         <div className="container mx-auto px-8 max-w-3xl text-center">
-          <h2 className="text-5xl font-heading mb-8 text-black dark:text-white">
+          <h2 className="text-5xl font-heading italic mb-8 text-black dark:text-white">
             Get In Touch
           </h2>
           <p className="text-lg font-sans mb-12 text-black dark:text-white font-light leading-relaxed">
@@ -328,7 +329,7 @@ export default function App() {
       <footer className="py-8 bg-[#f5f5f5] dark:bg-black text-center">
         <div className="container mx-auto px-8">
           <p className="text-sm font-sans text-black dark:text-white font-light">
-            © {new Date().getFullYear()} Adhil Mohammed. All rights reserved.
+            © {new Date().getFullYear()} Adhil Mohammed VK.
           </p>
         </div>
       </footer>
