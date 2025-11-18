@@ -49,6 +49,15 @@ const projects: Project[] = [
   },
 
   {
+    title: "Snake Game",
+    description:
+      "Snake game build for the purpose of lerarning javascript mobile movement",
+    tech: ["HTML", "Javascript", "CSS"],
+    live: "https://paamb.netlify.app/",
+    source: "https://github.com/adhilbayya/Snake-Game.git",
+    year: "2025",
+  },
+  {
     title: "Weather App",
     description:
       "Minimal weather forecasting app just build for the sake of learning API.",
