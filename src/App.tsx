@@ -255,7 +255,7 @@ export default function App() {
                     Java Developer @ Cranes Varsity
                   </h3>
                   <span className="text-sm font-sans text-black dark:text-white group-hover:text-white dark:group-hover:text-black font-medium">
-                    Apr 2024 - Jun 2026
+                    Apr 2024 - Jun 2024
                   </span>
                 </div>
 
