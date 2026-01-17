@@ -283,10 +283,10 @@ export default function App() {
 
                 <p className="text-lg font-sans mb-8 text-black dark:text-white group-hover:text-white dark:group-hover:text-black font-light leading-relaxed max-w-3xl">
                   Worked for one month as a full stack dev intern, Where I was
-                  working directly under the CTO with his guidence, Was a really
-                  good experience, also it was a paid intership, learned a lot
+                  working directly under the CTO with his guidance, Was a really
+                  good experience, also it was a paid internship, learned a lot
                   and came to know how projects are build in real-life, Team
-                  followed Scrum software methedologies and attended every
+                  followed Scrum software methodologies and attended every
                   standup's. Was a real good learning experience.
                 </p>
               </div>
