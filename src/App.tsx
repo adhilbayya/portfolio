@@ -29,6 +29,15 @@ const projects: Project[] = [
     year: "2025",
   },
   {
+    title: "Discuss",
+    description:
+      "A public discuss application where people can share the ideas they have and other's can comment the idea or counter the idea. The possibilities are limitless",
+    tech: ["React", "NextJS", "MongoDB", "AuthJS", "TailwindCSS"],
+    live: "https://disscuss.netlify.app",
+    source: "https://github.com/adhilbayya/Discuss-app.git",
+    year: "2026",
+  },
+  {
     title: "TaskFlow",
     description:
       "Kanban-style task manager with drag-and-drop functionality. Authentication using firebase and database using MongoDB",
@@ -96,7 +105,6 @@ export default function App() {
   const [isDark, setIsDark] = useState(false);
   const [showBackToTop, setShowBackToTop] = useState(false);
 
-  // Load theme on mount
   useEffect(() => {
     const saved = localStorage.getItem("theme");
     const prefersDark = window.matchMedia(
@@ -107,7 +115,6 @@ export default function App() {
     document.documentElement.classList.toggle("dark", initial);
   }, []);
 
-  // Toggle theme
   const toggleTheme = () => {
     const newDark = !isDark;
     setIsDark(newDark);
@@ -115,7 +122,6 @@ export default function App() {
     document.documentElement.classList.toggle("dark", newDark);
   };
 
-  // Back to top
   useEffect(() => {
     const onScroll = () => setShowBackToTop(window.scrollY > 500);
     window.addEventListener("scroll", onScroll);
@@ -128,7 +134,6 @@ export default function App() {
 
   return (
     <>
-      {/* THEME TOGGLE */}
       <button
         onClick={toggleTheme}
         className="fixed top-8 right-8 z-50 p-2 border border-black dark:border-white bg-[#f5f5f5] dark:bg-black hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-all duration-300"
@@ -141,14 +146,12 @@ export default function App() {
         )}
       </button>
 
-      {/* HERO */}
       <section
         id="hero"
         className="min-h-screen flex items-center justify-center bg-[#f5f5f5] dark:bg-black"
       >
         <div className="container mx-auto px-8 max-w-5xl">
           <div className="flex flex-col items-start gap-12">
-            {/* Name and Title */}
             <div>
               <div className="text-5xl italic md:text-6xl font-heading  mb-4 text-black dark:text-white leading-tight">
                 Hi, I'm
@@ -157,12 +160,10 @@ export default function App() {
                 Adhil Mohmd <span className="text-5xl">VK.</span>
               </div>
               <p className="text-xl italic md:text-2xl font-sans mb-12 text-black dark:text-white font-light tracking-tight">
-                <span className="text-sm not-italic">Wanna be</span> Full-Stack
-                Developer
+                <span className="text-sm not-italic">Wanna be</span> Developer
               </p>
             </div>
 
-            {/* Social Links */}
             <div className="flex gap-6">
               <a
                 href="https://github.com/adhilbayya"
@@ -188,7 +189,6 @@ export default function App() {
               </a>
             </div>
 
-            {/* Scroll indicator */}
             <button
               onClick={() => scrollTo("about")}
               className="group  p-4 bg-[#f5f5f5] dark:bg-black hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-all duration-300 mt-8"
@@ -199,7 +199,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* ABOUT / SKILLS */}
       <section
         id="about"
         className="py-32 bg-[#f5f5f5] dark:bg-black border-y border-black dark:border-white"
@@ -243,7 +242,58 @@ export default function App() {
         </div>
       </section>
 
-      {/* PROJECTS */}
+      <section id="projects" className="py-32 bg-[#f5f5f5] dark:bg-black">
+        <div className="container mx-auto px-8 max-w-6xl">
+          <h2 className="text-5xl font-heading mb-20 text-black dark:text-white">
+            Experience
+          </h2>
+          <div className="space-y-16">
+            <div className="group border border-black dark:border-white hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-all duration-300">
+              <div className="p-8 md:p-12">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-6">
+                  <h3 className="text-3xl md:text-4xl font-heading text-black dark:text-white group-hover:text-white dark:group-hover:text-black transition-colors">
+                    Java Developer @ Cranes Varsity
+                  </h3>
+                  <span className="text-sm font-sans text-black dark:text-white group-hover:text-white dark:group-hover:text-black font-medium">
+                    Apr 2024 - Jun 2026
+                  </span>
+                </div>
+
+                <p className="text-lg font-sans mb-8 text-black dark:text-white group-hover:text-white dark:group-hover:text-black font-light leading-relaxed max-w-3xl">
+                  This was an intership while I was in college, was a Java full
+                  stack dev, it was an unpaid intership where I kick started my
+                  career in tech learned a lot about full stack application and
+                  how it works. Most importantly learned how to work in a team
+                  and contribute.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="space-y-16">
+            <div className="group border border-black dark:border-white hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-all duration-300">
+              <div className="p-8 md:p-12">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-6">
+                  <h3 className="text-3xl md:text-4xl font-heading text-black dark:text-white group-hover:text-white dark:group-hover:text-black transition-colors">
+                    Fullstack Developer @ Tandemloop Technologies
+                  </h3>
+                  <span className="text-sm font-sans text-black dark:text-white group-hover:text-white dark:group-hover:text-black font-medium">
+                    Dec 2025 - Jan 2026
+                  </span>
+                </div>
+
+                <p className="text-lg font-sans mb-8 text-black dark:text-white group-hover:text-white dark:group-hover:text-black font-light leading-relaxed max-w-3xl">
+                  Worked for one month as a full stack dev intern, Where I was
+                  working directly under the CTO with his guidence, Was a really
+                  good experience, also it was a paid intership, learned a lot
+                  and came to know how projects are build in real-life, Team
+                  followed Scrum software methedologies and attended every
+                  standup's. Was a real good learning experience.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       <section id="projects" className="py-32 bg-[#f5f5f5] dark:bg-black">
         <div className="container mx-auto px-8 max-w-6xl">
           <h2 className="text-5xl font-heading mb-20 text-black dark:text-white">
@@ -311,7 +361,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* CONTACT */}
       <section
         id="contact"
         className="py-32 bg-[#f5f5f5] dark:bg-black border-y border-black dark:border-white"
@@ -334,7 +383,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* FOOTER */}
       <footer className="py-8 bg-[#f5f5f5] dark:bg-black text-center">
         <div className="container mx-auto px-8">
           <p className="text-sm font-sans text-black dark:text-white font-light">
@@ -343,7 +391,6 @@ export default function App() {
         </div>
       </footer>
 
-      {/* BACK TO TOP */}
       {showBackToTop && (
         <button
           onClick={() => scrollTo("hero")}
