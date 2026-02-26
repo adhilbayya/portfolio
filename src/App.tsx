@@ -38,6 +38,15 @@ const projects: Project[] = [
     year: "2026",
   },
   {
+    title: "Bookmark App",
+    description:
+      "A private bookmark application where you can store the URl's permanently, The user can login using their google account and store securely",
+    tech: ["React", "Supabase", "Google OAuth", "TailwindCSS"],
+    live: "https://bookmark-app-jade-chi.vercel.app",
+    source: "https://github.com/adhilbayya/bookmark-app",
+    year: "2026",
+  },
+  {
     title: "TaskFlow",
     description:
       "Kanban-style task manager with drag-and-drop functionality. Authentication using firebase and database using MongoDB",
